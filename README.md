@@ -3,6 +3,6 @@ File UI: MainActivity.kt, BookListScreen.kt, BookDetailScreen.kt | ViewModel: Bo
 Model & Data: Book.kt, BookData.kt
 
 ### Screenshot Aplikasi
-![Layar Loading](ss%20hasil/loading.png)
-![Layar Daftar](ss%20hasil/daftar.png)
-![Layar Detail](ss%20hasil/detail.png)
+![Layar Loading](ss-hasil/loading.png)
+![Layar Daftar](ss-hasil/daftar.png)
+![Layar Detail](ss-hasil/detail.png)
